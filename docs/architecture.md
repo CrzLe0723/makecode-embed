@@ -4,6 +4,13 @@
 
 MakeCode Embed is a Google Docs extension for rendering, embedding, and documenting Microsoft MakeCode blocks.
 
+## Repository and deployment layout
+
+- The repository root contains documentation, tests, notices, and the clasp configuration example.
+- `src/` is the Apps Script project root selected by clasp's `rootDir` setting.
+- `src/appsscript.json` is the Apps Script manifest and is pushed with the source files.
+- A developer's actual `.clasp.json` is local configuration and should not be committed.
+
 ## Initial architecture
 
 - **Google Apps Script** provides the bound-document menu, sidebar host, and document insertion functions.
